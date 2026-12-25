@@ -1,0 +1,63 @@
+# Web code: traps, motion, states
+
+## CSS traps
+| Trap | Use |
+|---|---|
+| `1fr` grid column stretched by long content | `minmax(0, 1fr)` |
+| Flex child will not shrink or shorten its text | `min-width: 0` on the child |
+| `100vh` hides the bottom button on phones | `100dvh`, with `100vh` before it as fallback |
+| `100vw` causes a sideways scrollbar | `width: 100%` |
+| `overflow-x: hidden` on a wrapper breaks sticky items | `overflow-x: clip`, and fix what overflows |
+| A sticky header covers the linked heading | `scroll-padding-top` on `html` |
+| The page behind a dialog scrolls | `overscroll-behavior: contain`, and lock the page |
+| Images move the page as they load | `width` and `height`, or `aspect-ratio` |
+| Long words or file names overflow | `overflow-wrap: anywhere` |
+| White scrollbars and inputs in dark mode | `color-scheme: light dark` |
+
+```css
+h1, h2, h3 { text-wrap: balance; }
+p { text-wrap: pretty; }
+.num { font-variant-numeric: tabular-nums; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+```
+
+## Motion
+Motion explains cause and place. If it explains nothing, leave it out.
+
+| Moment | Time |
+|---|---|
+| Hover, press, focus | 100 to 150ms |
+| Menu, dialog or popover opens | 180 to 250ms, ease-out |
+| It closes | 120 to 160ms, faster than opening |
+
+- Animate `transform` and `opacity`. Not width, height, top or left, and never `transition: all`.
+- Menus grow from the button that opened them, from about 0.96 to 1, not from 0. Dialogs grow from the centre.
+- A light press effect (about 0.98) suits buttons. Hover lift is only for things that can be clicked.
+- Things people can drag or reverse should be interruptible. Springs help there. No bounce in work tools.
+- Always respect reduced motion:
+
+```css
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+```
+
+## Every control has all its states
+Rest, hover, focus, pressed, disabled, loading, error, selected. Every data view has empty, loading, partial, error and very full.
+
+## Check in a real browser
+- Narrow phone, laptop and wide screen. Zoom to 200%.
+- Keyboard only, start to finish.
+- Light and dark, if both exist.
+- Long names, large figures, slow network, failed request.
+- Console free of errors.
+
+## Tools
+- Use the project's own libraries first. Do not add one for a single effect.
+- An automatic design checker can catch repeats such as nested cards, weak contrast and small targets. Check who publishes a tool and fix its version before running it, and treat its results as hints.
+- Further reading: Web Content Accessibility Guidelines, Apple Human Interface Guidelines, Material Design 3, Vercel Web Interface Guidelines.
