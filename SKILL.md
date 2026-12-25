@@ -25,7 +25,7 @@ Read this file, then only the guides the work needs.
 | Website, landing page, portfolio | `references/websites.md` + `references/web-code.md` |
 | Single HTML page, HTML report, email | `references/html-pages.md` |
 | PDF, printed report, invoice, slides | `references/pdf-documents.md` |
-| A ready-made colour pair or theme | `references/color-themes.md` |
+| A ready-made colour pair, theme or gradient | `references/color-themes.md` |
 
 ## Steps
 1. **State the job** in one sentence: who reads this, what they need from it, what they do next.

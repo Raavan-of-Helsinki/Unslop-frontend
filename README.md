@@ -11,7 +11,7 @@ A skill for AI coding agents that makes websites, software, HTML pages, PDFs and
 | `references/html-pages.md` | single HTML pages, reports, emails |
 | `references/pdf-documents.md` | PDFs, printed documents, slides |
 | `references/web-code.md` | CSS traps, scrollbars, motion, states, testing |
-| `references/color-themes.md` | ready-made colour pairs and themes |
+| `references/color-themes.md` | ready-made colour pairs, themes and gradient sets |
 
 ## Install
 Copy these files, keeping the `references` folder, into a folder named `unslop-design`:

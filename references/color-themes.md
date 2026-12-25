@@ -74,6 +74,35 @@ Same four roles as the cinema themes.
 - On base, primary works as text and secondary does not. On highlight it is the other way round.
 - It is an indigo-on-black set, which `SKILL.md` lists as a look to avoid by default. Use it when the subject suits it, such as space, flight or night, and keep the fills flat.
 
+## Gradient sets
+Ten five-colour sets from gradientarchive.com, listed light to dark. Made for one large gradient: a cover, hero, poster or video background.
+
+| # | Set | 1 | 2 | 3 | 4 | 5 | 1 on 5 |
+|---|---|---|---|---|---|---|---|
+| 01 | Blue Dream | `#B8DDFB` dark | `#678FF2` dark | `#1A57DF` white | `#8C5B8F` white | `#0F1F4B` white | 11.2:1 |
+| 02 | Polar Glass | `#A8F69B` dark | `#82B367` dark | `#A33EA2` white | `#0B6047` white | `#172F4C` white | 10.5:1 |
+| 03 | Neon Layers | `#EB863D` dark | `#B42986` white | `#7E29B6` white | `#4B1AD3` white | `#140357` white | 6.8:1 |
+| 04 | Riptide | `#D8F5F3` dark | `#3EA3E1` dark | `#2475C4` white | `#1A5CAC` white | `#080D14` white | 17.0:1 |
+| 05 | Molten Edge | `#EBAE39` dark | `#C32C53` white | `#9D2A69` white | `#2E1E91` white | `#05020D` white | 10.4:1 |
+| 06 | Fever Silk | `#F9B4C2` dark | `#E2618B` dark | `#BB6461` dark | `#AC2161` white | `#6A2E27` white | 6.1:1 |
+| 07 | Rose Flare | `#F7F2F2` dark | `#F6A2C2` dark | `#CD6FC7` dark | `#7846D2` white | `#382DA8` white | 9.0:1 |
+| 08 | Blue Crossing | `#D7ECF4` dark | `#4577D2` dark | `#1A42AC` white | `#133495` white | `#0A0B0F` white | 16.1:1 |
+| 09 | Venom | `#E7F8DD` dark | `#5BEE79` dark | `#1BAB56` dark | `#0D6236` white | `#010806` white | 18.2:1 |
+| 10 | Hot Silk | `#F6AF56` dark | `#D8473F` dark | `#A61446` white | `#7C0639` white | `#120023` white | 10.7:1 |
+
+The word after each code is the text colour that passes 4.5:1 on it: white, or dark as `#0A0B0F`.
+
+```css
+/* Riptide */
+.cover { background: linear-gradient(160deg, #080D14, #1A5CAC, #2475C4, #3EA3E1, #D8F5F3); }
+```
+- One gradient per page or video scene. Buttons, cards, charts and headings use a single flat colour from the set.
+- Put text over the darkest or lightest end, never across the middle, where no one text colour passes everywhere.
+- For an interface, take colour 5 as the background, 1 as the text and one of 2 to 4 as the accent.
+- Neon Layers, Rose Flare, Blue Dream and Venom are close to the purple, blue and neon looks that `SKILL.md` warns about. Use them when the subject calls for it.
+- Venom reads as gain or success. Molten Edge and Hot Silk read as loss or error. Keep them away from status colours and market data.
+- Blue Crossing has a sixth colour that was cut off in the source image.
+
 ## Duo palettes
 Two-colour pairs. Use one as the accent and the other for a single contrasting moment, such as a cover, a chart highlight or one section.
 
