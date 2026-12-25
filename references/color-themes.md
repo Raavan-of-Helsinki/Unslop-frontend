@@ -2,8 +2,43 @@
 
 Ready-made colours. `craft.md` still applies: neutrals carry the page and a theme colour is the accent.
 
-## Cinema (default)
-Tokyo Midnight for dashboards/stocks, Parisian Dawn for editorial. Full 10-theme set in the cinema-color-themes skill.
+## Cinema themes (default)
+Ten four-colour sets inspired by 35mm film. Use one when the project has no colours of its own: Tokyo Midnight for dashboards and market data, Parisian Dawn for editorial and general pages.
+
+| # | Theme | Highlight | Primary | Secondary | Base | Text on primary | Text on secondary |
+|---|---|---|---|---|---|---|---|
+| 01 | Parisian Dawn | `#F8F2EC` | `#D6A4A8` | `#5E768E` | `#171C24` | base | white |
+| 02 | Nordic Winter | `#EFF4F6` | `#9CBBC6` | `#335B5E` | `#0D171C` | base | highlight |
+| 03 | Tokyo Midnight | `#F4E6D2` | `#E59654` | `#1F6E6A` | `#0A1114` | base | highlight |
+| 04 | California Haze | `#FCE3C4` | `#E08265` | `#6A567B` | `#1B1722` | base | highlight |
+| 05 | Hong Kong 1962 | `#F7DFC2` | `#B23532` | `#265952` | `#120A0A` | highlight | highlight |
+| 06 | Arrakis Gold | `#FAF0DC` | `#E2AF6F` | `#9E5B34` | `#1A130F` | base | highlight |
+| 07 | Ocean Solitude | `#EAF3F5` | `#7BB0BE` | `#244A73` | `#07111F` | base | highlight |
+| 08 | Silver Gelatin | `#F4F3EE` | `#BAB8B1` | `#545556` | `#0D0E10` | base | highlight |
+| 09 | Roman Afternoon | `#FAF1E1` | `#D97B54` | `#5E6B47` | `#1C1612` | base | highlight |
+| 10 | Seoul Afterglow | `#F2EDF6` | `#D47B9E` | `#3A569C` | `#0C1020` | base | highlight |
+
+```css
+/* Tokyo Midnight */
+:root {
+  --color-highlight: #F4E6D2;
+  --color-accent-primary: #E59654;
+  --color-accent-secondary: #1F6E6A;
+  --color-base: #0A1114;
+}
+body { background: var(--color-base); color: var(--color-highlight); }
+.card {
+  background: color-mix(in srgb, var(--color-highlight) 6%, var(--color-base));
+  border: 1px solid color-mix(in srgb, var(--color-highlight) 15%, var(--color-base));
+}
+```
+- Base is the page and highlight is the text, at least 14:1 in every set. Swap the two for a light page.
+- Cards are a 4 to 10% wash of highlight over base, with borders at 12 to 18%. Those borders are too faint for inputs, which need 3:1.
+- On base, primary works as text in every set except Hong Kong 1962 (3.2:1, large text only). Secondary does not: use it for fills.
+- On highlight, only Hong Kong 1962 has a primary that works as text. Secondary works there in every set except Parisian Dawn (4.2:1, large text only).
+- Blend highlight, primary, secondary and base only on a cover or hero. Buttons, cards and headings stay flat.
+- Hong Kong 1962 is red and green. Keep it away from gains and losses, or errors and success.
+- Arrakis Gold and Roman Afternoon on a light page come close to the cream and burnt-orange look that `SKILL.md` warns about. Prefer them on base.
 
 ## Opal themes
 Ten four-colour sets: a light paper, two bright accents and a dark ink. Taken from the "Opal Cinema, Veil" reel by UI Moments.
