@@ -13,6 +13,8 @@
 | Images move the page as they load | `width` and `height`, or `aspect-ratio` |
 | Long words or file names overflow | `overflow-wrap: anywhere` |
 | White scrollbars and inputs in dark mode | `color-scheme: light dark` |
+| A scrollbar appearing pushes the content sideways | `scrollbar-gutter: stable` |
+| A thick default scrollbar inside a card or panel | a thin, quiet one, see Scrollbars |
 
 ```css
 h1, h2, h3 { text-wrap: balance; }
@@ -20,6 +22,27 @@ p { text-wrap: pretty; }
 .num { font-variant-numeric: tabular-nums; }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 ```
+
+## Scrollbars
+For a list, panel or code block that scrolls inside the page:
+
+```css
+.scroll-area {
+  --thumb: color-mix(in srgb, currentColor 45%, transparent);
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: var(--thumb) transparent;
+  scrollbar-gutter: stable;
+}
+@supports not (scrollbar-color: auto) {
+  .scroll-area::-webkit-scrollbar { width: 8px; height: 8px; }
+  .scroll-area::-webkit-scrollbar-thumb { background: var(--thumb); border-radius: 4px; }
+}
+```
+- The thumb must stay visible, about 3:1 against what is behind it. Never hide the scrollbar on content that scrolls.
+- Leave the page's own scrollbar to the system unless the design needs it.
+- One scrolling area per view where possible. A scrolling box inside a scrolling page is hard to use on a phone.
+- Keep the fallback: Safari reads `scrollbar-color` only from version 26.2.
 
 ## Motion
 Motion explains cause and place. If it explains nothing, leave it out.

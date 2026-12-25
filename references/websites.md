@@ -6,7 +6,7 @@ A visitor decides quickly whether this is for them. Say it, show it, let them ac
 - The headline says what it is and who it is for. Test: could a competitor use the same line? Then rewrite it.
 - One supporting sentence, one main action, at most one quiet second action.
 - Show the real product, work or place.
-- No badge above the headline unless it carries news.
+- No eyebrow label or badge above the headline unless it carries news, such as a release or a date.
 
 ## Page rhythm
 - Write the argument first as 4 to 7 plain sentences. Each becomes a section. Delete a section with nothing new to say.
@@ -28,12 +28,13 @@ Headings should make sense when read alone, from top to bottom.
 ## Proof
 - Real names, real numbers, a source and a date. Ask the user for them.
 - If there is no proof yet, leave the section out. An empty logo wall is worse than none.
+- A row of "10,000+", "99.9%" and "10x" reads as invented even when true. Give the exact figure with its source, or show the product at work.
 - Forms must reach a real destination, or be clearly marked as a demo.
 
 ## Look
 - Take the direction from the subject: its materials, places, tools and vocabulary. This is what stops it looking like a template.
 - One bold idea per page, and everything around it quiet.
-- Dark backgrounds need a reason. So do gradients.
+- Dark backgrounds need a reason. So do gradients and glows. Buttons and cards take a flat fill.
 
 ## Motion
 - One considered moment is worth more than every section fading in.

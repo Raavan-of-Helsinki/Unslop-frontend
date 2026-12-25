@@ -7,9 +7,16 @@ People use these screens every day. Speed and clarity beat impressions.
 - No welcome banner, no wall of figures nobody acts on. A figure earns its place if someone decides something from it.
 - Tables for comparing, lists for picking, cards only when items differ in shape.
 - One filled main action per view. Second actions are outlined or plain. Rare ones go in a menu.
+- Each button says what it does: "Send invite", "Create term", "Archive class". Not "Submit", "OK" or "Confirm".
+- Screen and section headings name the thing: "Files", "Storage", "Backups". Not "Your files, finally free" or "Room to breathe".
 - Put totals next to the action they affect.
 
+## Same job, same control
+- If four settings are on or off, all four are switches. Not a switch, a tick box, a dropdown and an On/Off pair.
+- Before building a control, look for one the product already has. A second version needs a reason.
+
 ## Rows and tables
+- A live dot or "Live" label goes only on the item that is live now, driven by real data. Not on every row, and no pulsing dot as decoration.
 - When a row opens one thing, the whole row is clickable, with hover, keyboard focus and a chevron. Use a real link so it opens in a new tab.
 - Rows with fields or several actions are not clickable as a whole.
 - Text left, figures right, headers aligned with their column. Keep headers visible on long tables.

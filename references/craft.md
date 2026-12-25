@@ -13,6 +13,7 @@ A small one-off page needs only the semantic layer.
 
 ## Colour
 - **Neutrals first, then one accent.** Use the accent in a few places per view: main action, current item, focus.
+- **Fills are flat.** No gradient on a button, card or heading, and no coloured glow under one. Shadows are neutral.
 - **Tint the neutrals** slightly toward the brand hue (OKLCH chroma about 0.005 to 0.015) in place of pure grey. Avoid pure black surfaces.
 - **Build scales in OKLCH**, so equal lightness looks equally light. Give a hex fallback where the output tool may not read `oklch()`.
 - **Text on a coloured surface** takes that surface's hue, darker or lighter, not mid-grey.
@@ -22,13 +23,15 @@ A small one-off page needs only the semantic layer.
 
 ## Type
 - One family is enough, two at most. Choose for the content: long reading, dense tables or display.
-- Use a fixed scale of about 5 to 7 sizes. Build hierarchy with size, weight and tone together.
+- Use a fixed scale of about 5 to 7 sizes for the whole product, and 2 or 3 of them in any one card or panel. Merge sizes that are nearly the same, such as 14 and 15.
+- Build hierarchy with weight and tone before adding a size.
 - **Three tones:** primary, secondary, meta. Check that the lightest still passes 4.5:1. Fading text to 45% often fails.
 - **Line height:** headings 1.1 to 1.25, body 1.5 to 1.6, dense tables 1.3 to 1.4.
 - **Line length:** 55 to 75 characters for reading text.
 - **Tracking:** headings above about 28px slightly tighter (-0.02em). Small capitals slightly wider (+0.04 to +0.08em). Body text unchanged. Not for Arabic or other joined scripts.
 - **Figures:** `font-variant-numeric: tabular-nums` in tables, prices and timers.
-- **Characters:** real quotes, a proper multiplication sign, a non-breaking space between number and unit.
+- **Characters:** where a mark is needed, use the real one: curly quotes for a quotation, a proper multiplication sign, a non-breaking space between number and unit.
+- **No marks for style:** no ¶ or § before a heading, no em dashes or ellipses in labels and help text, no quote marks around the name of a button. Write: Press Return next to your order.
 - **Digits** for counts in an interface: "3 files".
 - No chains of facts joined by middle dots. Two at most, or use columns.
 - Heading levels go in order. Style them with CSS, never by skipping a level.
@@ -47,7 +50,7 @@ A small one-off page needs only the semantic layer.
 Pick one cue per surface:
 - **Border:** flat, dense, good for tools and print.
 - **Surface steps:** 3 or 4 slightly different backgrounds. In dark mode, higher means lighter.
-- **Shadow:** for things that float, such as menus and dialogs. A tight one plus a soft one looks real.
+- **Shadow:** for things that float, such as menus and dialogs. A tight one plus a soft one looks real. A faint ring in the same stack is part of the shadow, not a second cue.
 
 ```css
 .floating {
@@ -64,7 +67,7 @@ Pick one cue per surface:
 A shadow used as an edge is lost in high-contrast mode and often in print, so keep the fallback.
 
 ## Icons and pictures
-- One icon set, one stroke width. Thin strokes with regular text, heavier with semibold.
+- One icon set, one stroke width, never emoji. Thin strokes with regular text, heavier with semibold.
 - An icon sits directly on the surface. No tinted box behind it.
 - An icon without a label needs an accessible name, and must be widely known.
 - Prefer real screenshots, photos or diagrams of the actual thing over stock art and 3D shapes.

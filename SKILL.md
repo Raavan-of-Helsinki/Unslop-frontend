@@ -25,6 +25,7 @@ Read this file, then only the guides the work needs.
 | Website, landing page, portfolio | `references/websites.md` + `references/web-code.md` |
 | Single HTML page, HTML report, email | `references/html-pages.md` |
 | PDF, printed report, invoice, slides | `references/pdf-documents.md` |
+| A ready-made colour pair or theme | `references/color-themes.md` |
 
 ## Steps
 1. **State the job** in one sentence: who reads this, what they need from it, what they do next.
@@ -41,33 +42,36 @@ Read this file, then only the guides the work needs.
 1. **Extra text.** A line that repeats the heading, label or button goes.
 2. **Coloured left borders** on cards, rows and quotes.
 3. **Boxes inside boxes.** Group with space and alignment first, then a divider, then a border.
-4. **Badges and dots on everything.** They mark exceptions. Normal is quiet text.
-5. **Decoration without a job:** glowing blobs, gradient text, frosted glass over a flat background, icons in tinted squares, sparkles, emoji used as icons.
-6. **Small capital labels above every heading.** Keep one only where it adds information.
+4. **Badges and dots on everything.** They mark exceptions. Normal is quiet text. A live dot goes only on what is live right now, from real data.
+5. **Decoration without a job:** glowing blobs, coloured glows under buttons and cards, gradient fills on buttons, cards and text, frosted glass over a flat background, icons in tinted squares, sparkles, emoji used as icons. Use a flat fill and one icon set.
+6. **Eyebrow labels:** the small capital label or pill above a heading. Keep one only where it adds information.
 7. **Repeated details:** the same date, name or count shown twice on one view.
+8. **Ornamental characters** in interface text: ¶ or § before a heading, em dashes, ellipses, quote marks around the name of a button. Use a comma, a full stop or a new line.
 
 ### Avoid as defaults
-8. Purple-to-blue gradients, neon on black, and the opposite cliche of cream with orange.
-9. A centred hero, then 3 equal cards, then numbered steps, then a bento grid.
-10. Everything centred. Left-align anything longer than two lines.
-11. An untouched component library, or the first font that comes to mind.
-12. One italic serif or coloured word in a plain headline.
-13. Monospace for a technical mood. It is for code and IDs.
-14. A sharp border and a big soft shadow on the same element. Pick one.
+9. Purple-to-blue gradients, neon on black, or a cream page with a burnt-orange accent. These are the first palettes a model reaches for.
+10. A centred hero, then 3 equal cards, then numbered steps, then a bento grid.
+11. Everything centred. Left-align anything longer than two lines.
+12. An untouched component library, or the first font that comes to mind.
+13. One italic serif or coloured word in a plain headline.
+14. Monospace for a technical mood. It is for code and IDs.
+15. A solid border and a large soft shadow on the same element. Pick one. A faint ring inside a shadow stack, as in `references/craft.md`, counts as shadow.
 
 ### Do
-15. **One main action per view**, named for what it does: "Export CSV", not "Submit".
-16. **Plain words.** Name the thing. No "unlock", "empower", "seamless", "supercharge".
-17. **Three levels of text**, made with size, weight and tone.
-18. **Space shows relationship:** tightest inside an item, wider between items, widest between sections.
-19. **Aligned figures:** tabular numerals, right-aligned, the same decimals in a column.
-20. **Readable contrast:** at least 4.5:1 for body text and 3:1 for large text and control edges (WCAG AA).
-21. **Errors that help:** what failed, why, what to do next.
-22. **Empty states that start something:** one line and the first action.
+16. **One main action per view.** The others are quieter.
+17. **Buttons name the action:** "Send invite", "Export CSV", "Archive class". Not "Submit", "OK" or "Confirm".
+18. **Plain words.** Name the thing. No "unlock", "empower", "seamless", "supercharge". A heading inside an app is the name of the thing: "Storage", not "Room to breathe".
+19. **Three levels of text**, made with weight and tone before size. Two or three sizes in one card are enough.
+20. **Space shows relationship:** tightest inside an item, wider between items, widest between sections.
+21. **Aligned figures:** tabular numerals, right-aligned, the same decimals in a column.
+22. **Readable contrast:** at least 4.5:1 for body text and 3:1 for large text and control edges (WCAG AA).
+23. **Errors that help:** what failed, why, what to do next.
+24. **Empty states that start something:** one line and the first action.
+25. **Same job, same control.** If four settings are on or off, all four are switches. Look for an existing component before making a new one.
 
 ### Never invent
-23. No made-up users, uptime, testimonials, client logos, ratings or figures. Use a marked placeholder and tell the user.
-24. No form or button that pretends to work.
+26. No made-up users, uptime, testimonials, client logos, ratings or figures. "10,000+ customers", "99.9% uptime" and "10x faster" are the usual shapes. Show the real product in their place, or use a marked placeholder and tell the user.
+27. No form or button that pretends to work.
 
 ## What not to cut
 Removing too much is also a failure. Keep, and shorten if needed:
@@ -75,16 +79,19 @@ Removing too much is also a failure. Keep, and shorten if needed:
 - units, currency, dates, sources and the basis of a figure;
 - warnings, the consequences of a destructive action, legal and safety text;
 - visible labels on form fields. A placeholder is not a label;
-- status in words. Colour alone fails for colour-blind readers and in black and white print.
+- status in words. Colour alone fails for colour-blind readers and in black and white print;
+- characters that carry meaning: § in a legal reference, an ellipsis on shortened text, quote marks around a real quotation.
 
 ## Reviewing an existing design
 List each finding as: where, what is wrong, why it matters to the reader, the smallest fix. Order by effect on the reader, not by ease. Separate faults (unreadable, broken, misleading) from taste. Do not redesign what was not asked for.
 
 ## Final check
 - [ ] The main point is clear within five seconds.
-- [ ] One main action, and it is obvious.
+- [ ] One main action, and every button says what it does.
 - [ ] Every line, border, icon and colour has a job.
+- [ ] The same job uses the same control everywhere.
 - [ ] Longest content, empty, loading and error states look right.
+- [ ] Nothing moves while the page loads.
 - [ ] Contrast, keyboard use and text size are fine.
 - [ ] Nothing is invented.
 - [ ] Without the logo, it would still not be mistaken for a template.
