@@ -63,6 +63,17 @@ Ten four-colour sets: a light paper, two bright accents and a dark ink. Taken fr
 - 01, 04, 06 and 10 sit close to the purple, blue and neon look that `SKILL.md` warns about. Use them when the brand or subject calls for it.
 - Red, orange and yellow accents (03, 05, 09) can be mistaken for error or warning. Do not use them as the accent beside status colours.
 
+## Single themes
+Same four roles as the cinema themes.
+
+| Theme | Highlight | Primary | Secondary | Base | Text on primary | Text on secondary |
+|---|---|---|---|---|---|---|
+| Cobalt Eclipse | `#EEF2FF` | `#818CF8` | `#4338CA` | `#070918` | base | highlight |
+
+- Cobalt Eclipse, also called Deep Space Cobalt, comes from a reel by @guanmo_ai. Primary is its ambient light and secondary its layering colour.
+- On base, primary works as text and secondary does not. On highlight it is the other way round.
+- It is an indigo-on-black set, which `SKILL.md` lists as a look to avoid by default. Use it when the subject suits it, such as space, flight or night, and keep the fills flat.
+
 ## Duo palettes
 Two-colour pairs. Use one as the accent and the other for a single contrasting moment, such as a cover, a chart highlight or one section.
 
