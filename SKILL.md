@@ -85,6 +85,16 @@ Removing too much is also a failure. Keep, and shorten if needed:
 ## Reviewing an existing design
 List each finding as: where, what is wrong, why it matters to the reader, the smallest fix. Order by effect on the reader, not by ease. Separate faults (unreadable, broken, misleading) from taste. Do not redesign what was not asked for.
 
+When asked to fix it, work in this order. Structure comes before colour, because colour hides uneven spacing without curing it.
+1. **Spacing.** Measure every gap, then reduce them to three or four sizes. Cards in a row share their edges and height.
+2. **Card layout.** Label first, then the number, then the change. A small icon sits in a corner and never pushes the number aside.
+3. **Corners.** One radius scale for the whole view.
+4. **Surface and colour.** Remove heavy shadows and solid black blocks, then add one accent.
+5. **Icons.** One set, with the same gap between icon and label everywhere.
+6. **Content.** Each chart answers a question the reader has. Drop decimals that carry nothing and filler greetings. Colour a change by whether it is good or bad, not by its direction: closed tickets are good news.
+
+After step 6, check that every number, legend and label still agrees with the data.
+
 ## Final check
 - [ ] The main point is clear within five seconds.
 - [ ] One main action, and every button says what it does.
