@@ -35,7 +35,7 @@ body { background: var(--color-base); color: var(--color-highlight); }
 - Base is the page and highlight is the text, at least 14:1 in every set. Swap the two for a light page.
 - Cards are a 4 to 10% wash of highlight over base, with borders at 12 to 18%. Those borders are too faint for inputs, which need 3:1.
 - On base, primary works as text in every set except Hong Kong 1962 (3.2:1, large text only). Secondary does not: use it for fills.
-- On highlight, only Hong Kong 1962 has a primary that works as text. Secondary works there in every set except Parisian Dawn (4.2:1, large text only).
+- On highlight, only Hong Kong 1962 has a primary that works as text. Secondary works there in every set except Parisian Dawn (4.3:1, large text only).
 - Blend highlight, primary, secondary and base only on a cover or hero. Buttons, cards and headings stay flat.
 - Hong Kong 1962 is red and green. Keep it away from gains and losses, or errors and success.
 - Arrakis Gold and Roman Afternoon on a light page come close to the cream and burnt-orange look that `SKILL.md` warns about. Prefer them on base.
