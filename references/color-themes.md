@@ -7,16 +7,16 @@ Ten four-colour sets inspired by 35mm film. Use one when the project has no colo
 
 | # | Theme | Highlight | Primary | Secondary | Base | Text on primary | Text on secondary |
 |---|---|---|---|---|---|---|---|
-| 01 | Parisian Dawn | `#F8F2EC` | `#D6A4A8` | `#5E768E` | `#171C24` | base | white |
-| 02 | Nordic Winter | `#EFF4F6` | `#9CBBC6` | `#335B5E` | `#0D171C` | base | highlight |
+| 01 | Parisian Dawn | `#F8F2EC` | `#D6A4A8` | `#5E758E` | `#171C24` | base | white |
+| 02 | Nordic Winter | `#EFF4F6` | `#9CB8C6` | `#335B5E` | `#0D171C` | base | highlight |
 | 03 | Tokyo Midnight | `#F4E6D2` | `#E59654` | `#1F6E6A` | `#0A1114` | base | highlight |
-| 04 | California Haze | `#FCE3C4` | `#E08265` | `#6A567B` | `#1B1722` | base | highlight |
+| 04 | California Haze | `#FCE3C4` | `#E08266` | `#6A587B` | `#181722` | base | highlight |
 | 05 | Hong Kong 1962 | `#F7DFC2` | `#B23532` | `#265952` | `#120A0A` | highlight | highlight |
 | 06 | Arrakis Gold | `#FAF0DC` | `#E2AF6F` | `#9E5B34` | `#1A130F` | base | highlight |
-| 07 | Ocean Solitude | `#EAF3F5` | `#7BB0BE` | `#244A73` | `#07111F` | base | highlight |
-| 08 | Silver Gelatin | `#F4F3EE` | `#BAB8B1` | `#545556` | `#0D0E10` | base | highlight |
+| 07 | Ocean Solitude | `#EAF3F5` | `#78B0BE` | `#244A73` | `#07111F` | base | highlight |
+| 08 | Silver Gelatin | `#F4F3EE` | `#BAB8B1` | `#545558` | `#0D0E10` | base | highlight |
 | 09 | Roman Afternoon | `#FAF1E1` | `#D97B54` | `#5E6B47` | `#1C1612` | base | highlight |
-| 10 | Seoul Afterglow | `#F2EDF6` | `#D47B9E` | `#3A569C` | `#0C1020` | base | highlight |
+| 10 | Seoul Afterglow | `#F2EDF6` | `#D47B9E` | `#3A589C` | `#0C1020` | base | highlight |
 
 ```css
 /* Tokyo Midnight */
