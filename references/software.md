@@ -31,6 +31,8 @@ People use these screens every day. Speed and clarity beat impressions.
 ## Forms
 - Labels above fields, always visible. Help text only where people go wrong.
 - Allow paste everywhere, including codes and email.
+- Take any reasonable format and clean it up: spaces and dashes in a phone number, commas in an amount. If a value could be read two ways, such as 03/04/2026, show how it was understood.
+- Check a field when the person leaves it, not while they type. Once an error shows, clear it as soon as the value is right.
 - Do not leave Save disabled without a reason. Let people press it, then show what is missing and focus the first error.
 - While saving, keep the button's label and width and add a small indicator.
 - Clicking a label ticks its box, with no dead gap between them.
@@ -41,7 +43,16 @@ People use these screens every day. Speed and clarity beat impressions.
 - Answer every press within about 100ms, even if only with a pressed state.
 - Under about 200ms show no spinner. Once shown, keep it about 300ms so it does not flash.
 - One loading layout in the shape of the finished screen, with space reserved so nothing moves.
-- **Show the result before the server confirms only for small, reversible actions** (star, tick, reorder), and undo it with a message if it fails. Never for payments, approvals, submissions or deletions.
+- **Show the result before the server confirms only for small, reversible actions** (star, tick, reorder), and undo it with a message if it fails. Never for payments, approvals or submissions. Deletions follow Undo or confirm.
+
+## Undo or confirm
+- **Can be brought back** (a file, a row, an archived item): do it at once and offer Undo in the message. No "Are you sure?".
+- Keep the item recoverable after the message goes, in a bin or history. Undo works by keyboard, and the message does not vanish while it has focus or the pointer is on it.
+- **Cannot be brought back** (payment, filing, sending, permanent deletion): confirm first, naming the item and the consequence.
+
+## Drag and drop
+- An item dropped near a valid place snaps into it. Show the target before release.
+- Give the same result without dragging, such as Move up and Move to.
 
 ## Memory and keyboard
 - Tabs, filters, search, sort and page number live in the address, so Back, refresh and shared links work. Never put personal or secret data there.

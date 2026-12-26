@@ -27,4 +27,4 @@ git clone https://github.com/Raavan-of-Helsinki/Unslop-frontend ~/.claude/skills
 Then ask, for example: "Use unslop-design to review this page."
 
 ## Credit
-Twenty of the starting rules come from the videos "How to unslop your UI", part 1 and part 2, by @gkurttech.
+Twenty of the starting rules come from the videos "How to unslop your UI", part 1 and part 2, by @gkurttech. The rules on undo, field errors, snapping, step direction, blurred images, fading lists, long numbers and input formats come from the video "17 more UI details AI won't do by default".

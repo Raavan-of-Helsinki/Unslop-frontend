@@ -11,6 +11,7 @@
 | A sticky header covers the linked heading | `scroll-padding-top` on `html` |
 | The page behind a dialog scrolls | `overscroll-behavior: contain`, and lock the page |
 | Images move the page as they load | `width` and `height`, or `aspect-ratio` |
+| Large photos pop in | a tiny blurred copy or main colour as the background until the file loads |
 | Long words or file names overflow | `overflow-wrap: anywhere` |
 | White scrollbars and inputs in dark mode | `color-scheme: light dark` |
 | A scrollbar appearing pushes the content sideways | `scrollbar-gutter: stable` |
@@ -44,6 +45,21 @@ For a list, panel or code block that scrolls inside the page:
 - One scrolling area per view where possible. A scrolling box inside a scrolling page is hard to use on a phone.
 - Keep the fallback: Safari reads `scrollbar-color` only from version 26.2.
 
+## More below
+A list cut off exactly between two rows looks finished. Fade its lower edge while there is more, and remove the fade at the end so the last row is clear:
+
+```css
+@property --fade { syntax: "<length>"; inherits: false; initial-value: 0px; }
+@keyframes fade-end { 0%, 90% { --fade: 48px; } 100% { --fade: 0px; } }
+.fade-end {
+  overflow-y: auto;
+  mask: linear-gradient(#000 calc(100% - var(--fade)), transparent);
+  animation: fade-end linear;
+  animation-timeline: scroll(self);
+}
+```
+A list that fits shows no fade. Browsers without scroll timelines show the plain list, so the scrollbar stays the main sign.
+
 ## Motion
 Motion explains cause and place. If it explains nothing, leave it out.
 
@@ -57,6 +73,7 @@ Motion explains cause and place. If it explains nothing, leave it out.
 - Menus grow from the button that opened them, from about 0.96 to 1, not from 0. Dialogs grow from the centre.
 - A light press effect (about 0.98) suits buttons. Hover lift is only for things that can be clicked.
 - Things people can drag or reverse should be interruptible. Springs help there. No bounce in work tools.
+- Steps show direction: forward brings the next one in from the right, back from the left. Swap the sides in right-to-left languages. With reduced motion, change without sliding.
 - Always respect reduced motion:
 
 ```css

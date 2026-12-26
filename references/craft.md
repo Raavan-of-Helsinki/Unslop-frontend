@@ -33,6 +33,7 @@ A small one-off page needs only the semantic layer.
 - **Characters:** where a mark is needed, use the real one: curly quotes for a quotation, a proper multiplication sign, a non-breaking space between number and unit.
 - **No marks for style:** no ¶ or § before a heading, no em dashes or ellipses in labels and help text, no quote marks around the name of a button. Write: Press Return next to your order.
 - **Digits** for counts in an interface: "3 files".
+- **Long numbers in groups:** card and account numbers in fours, phone and tax numbers the way their country writes them, thousands separators in amounts. Make the gaps with CSS so a copied number has no spaces.
 - No chains of facts joined by middle dots. Two at most, or use columns.
 - Heading levels go in order. Style them with CSS, never by skipping a level.
 

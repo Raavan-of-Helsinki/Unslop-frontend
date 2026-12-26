@@ -65,13 +65,14 @@ Read this file, then only the guides the work needs.
 20. **Space shows relationship:** tightest inside an item, wider between items, widest between sections.
 21. **Aligned figures:** tabular numerals, right-aligned, the same decimals in a column.
 22. **Readable contrast:** at least 4.5:1 for body text and 3:1 for large text and control edges (WCAG AA).
-23. **Errors that help:** what failed, why, what to do next.
+23. **Errors that help:** what failed, why, what to do next. Shown after the person leaves the field, not while they type.
 24. **Empty states that start something:** one line and the first action.
-25. **Same job, same control.** If four settings are on or off, all four are switches. Look for an existing component before making a new one.
+25. **Undo over "Are you sure?"** for anything that can be brought back. Confirm only what cannot.
+26. **Same job, same control.** If four settings are on or off, all four are switches. Look for an existing component before making a new one.
 
 ### Never invent
-26. No made-up users, uptime, testimonials, client logos, ratings or figures. "10,000+ customers", "99.9% uptime" and "10x faster" are the usual shapes. Show the real product in their place, or use a marked placeholder and tell the user.
-27. No form or button that pretends to work.
+27. No made-up users, uptime, testimonials, client logos, ratings or figures. "10,000+ customers", "99.9% uptime" and "10x faster" are the usual shapes. Show the real product in their place, or use a marked placeholder and tell the user.
+28. No form or button that pretends to work.
 
 ## What not to cut
 Removing too much is also a failure. Keep, and shorten if needed:
