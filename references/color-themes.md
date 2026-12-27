@@ -114,5 +114,13 @@ Two-colour pairs. Use one as the accent and the other for a single contrasting m
 | 04 | Emerald / Blush | `#145443` | `#E6BDB5` | 5.2:1 | white | near-black |
 | 05 | Cherry / Cotton Candy | `#7A0C18` | `#EBB3BB` | 6.2:1 | white | near-black |
 | 06 | Terracotta / Sage | `#E2702B` | `#93AE7C` | 1.3:1, never as text | near-black | near-black |
+| 07 | Obsidian / Amber | `#0D0E12` | `#F6C85F` | 12.3:1 | white | near-black |
+| 08 | Graphite / Coral | `#0F1822` | `#FF7A5C` | 7.0:1 | white | near-black |
+| 09 | Orbit / Ice | `#0B1B2B` | `#CDEFFF` | 14.4:1 | white | near-black |
+| 10 | Pine / Lime | `#0E2F24` | `#B6FF00` | 11.9:1 | white | near-black |
+| 11 | Violet / Lilac | `#3B1F6B` | `#D9C8FF` | 8.6:1 | white | near-black |
+| 12 | Teal / Aqua | `#0A3D3D` | `#3FF2C5` | 8.4:1 | white | near-black |
+
+Pairs 07–12 are dark-ground duos: use A as the canvas and B as the single accent. "Don't just be part of the market, stand out!"
 
 "A on B" is the WCAG contrast when one colour of the pair is text or an icon on the other. Body text needs 4.5:1 and large text 3:1. The last two columns give the text colour that passes 4.5:1 on each fill, with near-black as `#111111`.
